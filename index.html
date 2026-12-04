@@ -1,106 +1,570 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Wanderly — discover the extraordinary side of Cavite, Philippines.">
-  <title>WANDERLY — 16-BIT QUEST</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <style>
-    /* Bottom contact section: use the local bg_index video as its full background. */
-    .contact-section {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-    }
-    .contact-section > .contact-bg {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      pointer-events: none;
-    }
-    .contact-section::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      background: rgba(0, 0, 0, 0.48);
-      pointer-events: none;
-    }
-    .contact-section > .contact-inner {
-      position: relative;
-      z-index: 2;
-    }
-  </style>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DISCOVER NAIC | Naic, Cavite, Philippines</title>
+    <meta
+      name="description"
+      content="A 16-bit retro RPG travel guide to Naic, Cavite, Philippines."
+    />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loader">
+      <p>LOADING NAIC...</p>
+      <div class="bar"><i></i></div>
+    </div>
+    <header id="nav">
+      <a class="logo" href="#home">NAIC</a>
+      <button id="burger" aria-expanded="false" aria-controls="menu">
+        MENU
+      </button>
+      <nav id="menu" aria-label="Main">
+        <a href="#home">Home</a><a href="#about">About</a
+        ><a href="#attractions">Sights</a><a href="#experiences">Journal</a
+        ><a href="#gallery">Gallery</a><a href="#food">Food</a
+        ><a href="#stay">Stay</a><a href="#guide">Guide</a
+        ><a href="#activities">Quests</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <div id="prog" aria-hidden="true"><i></i></div>
+    <aside id="hud" aria-label="Adventure progress">
+      <b id="lv">LV 1/10</b><span id="dots" aria-hidden="true"></span>
+    </aside>
 
-</head>
-<body>
-  <div class="loader" id="loader"><div class="loader-mark">W<span>.</span></div><div class="loader-line"><i></i></div><small>PRESS START TO EXPLORE</small></div>
-  <div class="progress" id="progress"></div>
-  <header class="nav" id="nav"><a class="brand" href="index.html">WANDER<span>LY</span><sup>®</sup></a><button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i></i><i></i></button>
-    <nav id="menu"><a href="#discover">DISCOVER</a><a href="#stories">STORIES</a><a href="#guide">TRAVEL GUIDE</a><a href="#contact" class="nav-cta">LET'S GO <b>↗</b></a></nav>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="hero-bg"></div><div class="hero-shade"></div>
-      <div class="hero-top"><span>THE PHILIPPINES / 14°16' N 120°52' E</span><span>CURATED FOR THE CURIOUS <b>✳</b></span></div>
-      <div class="hero-content"><p class="eyebrow reveal">PLAYER 01 — QUEST START</p><h1 class="hero-title"><span>GO</span> EXPLORE<br><em>THE</em> UNKNOWN<span class="period">.</span></h1>
-      <div class="hero-bottom"><p>Find the places that make you feel<br>something. Start with Cavite.</p><a class="round-link" href="#discover" aria-label="Explore"><span>↓</span></a><div class="hero-index"><b>01</b> / 04</div></div></div>
-      <div class="hero-vertical">TRAVEL • EXPLORE • REPEAT</div>
-    </section>
-    <div class="ticker"><div class="ticker-track"><span>PRESS START TO EXPLORE ✳ EXPLORE WITHOUT LIMITS ✳ MAKE EVERY MOMENT COUNT ✳ </span><span>PRESS START TO EXPLORE ✳ EXPLORE WITHOUT LIMITS ✳ MAKE EVERY MOMENT COUNT ✳ </span></div></div>
-
-    <section class="intro section-pad" id="discover"><div class="section-kicker"><span>01 / THE DESTINATION</span><span>CALABARZON, PH</span></div>
-      <div class="intro-grid"><h2 class="display reveal">A LITTLE<br> CLOSER TO<br><span>WONDER.</span></h2><div class="intro-copy reveal"><p class="big-copy">Some places are more than a pin on a map. They're a feeling, a story, a reason to take the long way home.</p><p>Welcome to Cavite — where mountain air meets historic streets, where every turn leads to a new discovery, and every trip becomes a story worth telling.</p><a class="text-link" href="#map">EXPLORE THE MAP <b>↗</b></a></div></div>
-    </section>
-
-    <section class="map-section" id="map"><div class="map-head"><div><span class="eyebrow">PICK YOUR NEXT ADVENTURE</span><h2 class="display">THE MAP IS<br><span>YOURS.</span></h2></div><p>Start with the Philippines.<br>Zoom into Cavite. Pick a place.<br>Make it your own.</p></div>
-      <div class="map-stage" id="mapStage">
-        <div class="map-image" id="mapImage">
-          <div class="map-label map-ph">PHILIPPINES <small>7,641 ISLANDS</small></div>
-          <div class="island island-luzon"></div><div class="island island-visayas"></div><div class="island island-mindanao"></div>
-          <div class="map-blur"></div><div class="focus-ring"></div>
-          <div class="cavite-pin" id="cavitePin"><span class="pin-pulse"></span><b>CAVITE</b><small>EXPLORE ↗</small></div>
-          <div class="map-caption">14°16' N / 120°52' E</div>
+    <main>
+      <section
+        id="home"
+        class="hero"
+        data-img="b"
+        data-p="center 40%"
+        data-n="HOME"
+      >
+        <div class="clouds"><i></i><i></i><i></i></div>
+        <span class="fl" style="left: 7%; top: 62%">🌴</span
+        ><span class="fl" style="right: 8%; top: 58%; animation-delay: -1s"
+          >🐚</span
+        ><span class="fl" style="right: 20%; top: 22%; animation-delay: -2s"
+          >⭐</span
+        >
+        <div class="hero-in">
+          <p class="sub">NEW GAME</p>
+          <h1>DISCOVER<br />NAIC</h1>
+          <p class="loc">Naic, Cavite, Philippines</p>
+          <p class="tag">Your Next Adventure Begins Here.</p>
+          <a class="btn" href="#about">START EXPLORING</a>
+          <p class="press">PRESS START</p>
         </div>
-        <div class="map-instruction"><span class="pulse-dot"></span> SELECT CAVITE TO EXPLORE</div>
-      </div>
-      <div class="map-note"><span>SCROLL TO DISCOVER</span><span>01 — 23 MUNICIPALITIES & CITIES</span></div>
-    </section>
+        <div class="waves"></div>
+      </section>
 
-    <section class="destinations section-pad" id="places"><div class="section-kicker"><span>02 / PICK A PLACE</span><span>THE CAVITE COLLECTION</span></div>
-      <div class="destination-heading"><h2 class="display reveal">WHERE TO<br><span>FROM HERE?</span></h2><p>Every destination has its own rhythm. Choose your direction and let the day unfold.</p></div>
-      <div class="destination-grid">
-        <a class="destination-card tall reveal" href="destinations/tagaytay.html"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=85" alt="Mountain landscape"><div class="card-overlay"></div><span class="card-number">01 / CITY</span><div class="card-info"><small>COOL AIR • SCENIC VIEWS</small><h3>TAGAYTAY</h3><b>EXPLORE ↗</b></div></a>
-        <a class="destination-card reveal" href="destinations/indang.html"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85" alt="Forest"><div class="card-overlay"></div><span class="card-number">02 / MUNICIPALITY</span><div class="card-info"><small>NATURE • SLOW DAYS</small><h3>INDANG</h3><b>EXPLORE ↗</b></div></a>
-        <a class="destination-card reveal" href="destinations/kawit.html"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85" alt="Historic architecture"><div class="card-overlay"></div><span class="card-number">03 / MUNICIPALITY</span><div class="card-info"><small>HISTORY • CULTURE</small><h3>KAWIT</h3><b>EXPLORE ↗</b></div></a>
-        <a class="destination-card reveal" href="destinations/ternate.html"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Coastline"><div class="card-overlay"></div><span class="card-number">04 / MUNICIPALITY</span><div class="card-info"><small>COAST • ADVENTURE</small><h3>TERNATE</h3><b>EXPLORE ↗</b></div></a>
-      </div>
-      <div class="all-destinations"><a class="text-link" href="#all-places">VIEW ALL DESTINATIONS <b>↘</b></a></div>
-      <div class="place-chips" id="all-places"><a href="destinations/tagaytay.html">Tagaytay</a><a href="destinations/indang.html">Indang</a><a href="destinations/kawit.html">Kawit</a><a href="destinations/ternate.html">Ternate</a><a href="#">Silang</a><a href="#">Maragondon</a><a href="#">Imus</a><a href="#">Dasmariñas</a><a href="#">Naic</a><a href="#">Mendez</a><a href="#">Alfonso</a><a href="#">Amadeo</a></div>
-    </section>
+      <section id="about" class="sec" data-n="ABOUT">
+        <h2>About the destination</h2>
+        <p class="lead">
+          Naic sits on the Cavite coast of Manila Bay, where fishing
+          communities, old stone churches and revolutionary history share the
+          same shoreline.
+        </p>
+        <div class="grid">
+          <article class="card px">
+            <div class="ph" data-img="b" data-p="center 70%"></div>
+            <h3>The Coast</h3>
+            <p>
+              Naic faces Manila Bay on the southwest side of Cavite. Expect wide
+              skies, sea breezes and sunsets over the water.
+            </p>
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="a" data-p="30% 20%" data-s="220%"></div>
+            <h3>1897 Revolution</h3>
+            <p>
+              Naic hosted gatherings of Cavite revolutionaries in 1897 during
+              the Philippine Revolution.
+              <span class="v">VERIFY dates and details</span>
+            </p>
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="a" data-p="90% 70%" data-s="220%"></div>
+            <h3>Culture and Community</h3>
+            <p>
+              Local life revolves around fiestas, family tables, church and the
+              sea. Greet people, ask before taking photos, and eat what locals
+              eat.
+            </p>
+          </article>
+        </div>
+      </section>
 
-    <section class="story-section" id="stories"><div class="story-image"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=90" alt="Scenic lake and mountains"></div><div class="story-content"><span class="eyebrow">03 / THE FEELING OF GETTING LOST</span><h2 class="display">TAKE THE<br>SCENIC<br><i>ROUTE.</i></h2><p>Trade the familiar for the unforgettable. Chase golden-hour views, discover quiet corners, meet locals, and collect moments you won't find in a checklist.</p><a class="dark-button" href="#experiences">SEE THE STORIES <b>↗</b></a><div class="story-stamp">W / 2026<br>ISSUE NO. 01</div></div></section>
+      <section id="attractions" class="sec" data-n="SIGHTS">
+        <h2>Tourist attractions</h2>
+        <p class="lead">
+          Four stops to unlock. Each EXPLORE button opens the place on Google
+          Maps.
+        </p>
+        <div class="grid">
+          <article class="card px">
+            <div class="ph" data-img="a" data-p="35% 25%" data-s="240%"></div>
+            <h3>Naic Parish Church</h3>
+            <p>
+              A historic parish church at the heart of town and a natural start
+              for a heritage walk.
+            </p>
+            <small>Naic, Cavite. Exact address: VERIFY</small
+            ><a
+              class="btn sm"
+              target="_blank"
+              rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Naic+Parish+Church+Cavite"
+              >EXPLORE</a
+            >
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="a" data-p="20% 45%" data-s="260%"></div>
+            <h3>Casa Hacienda de Naic</h3>
+            <p>
+              A heritage-style property in Naic, popular for its old-world look.
+              Check the current visiting policy.
+            </p>
+            <small>Naic, Cavite. Exact address: VERIFY</small
+            ><a
+              class="btn sm"
+              target="_blank"
+              rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Hacienda+de+Naic+Cavite"
+              >EXPLORE</a
+            >
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="c" data-p="10% 50%" data-s="200%"></div>
+            <h3>Timalan Beach</h3>
+            <p>
+              A Manila Bay shoreline for swimming, picnics and sunset watching.
+            </p>
+            <small>Timalan area, Naic. Exact address: VERIFY</small
+            ><a
+              class="btn sm"
+              target="_blank"
+              rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Timalan+Beach+Naic+Cavite"
+              >EXPLORE</a
+            >
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="b" data-p="20% 90%" data-s="200%"></div>
+            <h3>Bucana Beach</h3>
+            <p>
+              A coastal stop for sea views, a walk on the shore and relaxed
+              afternoons.
+            </p>
+            <small>Bucana area, Naic. Exact address: VERIFY</small
+            ><a
+              class="btn sm"
+              target="_blank"
+              rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Bucana+Beach+Naic+Cavite"
+              >EXPLORE</a
+            >
+          </article>
+        </div>
+      </section>
 
-    <section class="experiences section-pad" id="experiences"><div class="section-kicker"><span>04 / MAKE IT YOURS</span><span>EXPERIENCES & MOMENTS</span></div><div class="experience-grid"><div><h2 class="display reveal">NOT JUST<br>A PLACE.<br><span>A FEELING.</span></h2><p class="experience-intro">The best part of a trip isn't always the destination. It's the little things that happen along the way.</p></div><div class="experience-list"><article><span>01</span><div><h3>THE FIRST LOOK</h3><p>That moment when the view opens up and everything goes quiet.</p></div><b>↗</b></article><article><span>02</span><div><h3>LOCAL FLAVORS</h3><p>Find your new favorite meal in a place you've never been.</p></div><b>↗</b></article><article><span>03</span><div><h3>UNPLANNED STOPS</h3><p>Take the detour. The best discoveries are rarely on the itinerary.</p></div><b>↗</b></article></div></div></section>
+      <section id="experiences" class="sec" data-n="JOURNAL">
+        <h2>Travel experiences</h2>
+        <p class="lead">
+          Your adventure journal. These entries are sample templates. Replace
+          them with your own group's real stories.
+        </p>
+        <div class="grid">
+          <article class="note px">
+            <span class="tmpl">TEMPLATE: EDIT ME</span>
+            <h3>Group Adventures</h3>
+            <p>
+              [Group name] met at sunrise with snacks, speakers and a plan that
+              lasted ten minutes. Write your crew's story here.
+            </p>
+          </article>
+          <article class="note px">
+            <span class="tmpl">TEMPLATE: EDIT ME</span>
+            <h3>Beach Days</h3>
+            <p>
+              [Describe the water, the weather and the moment everyone ran in at
+              once.]
+            </p>
+          </article>
+          <article class="note px">
+            <span class="tmpl">TEMPLATE: EDIT ME</span>
+            <h3>Heritage Hunt</h3>
+            <p>
+              [Which landmark did you visit? What did you learn that surprised
+              you?]
+            </p>
+          </article>
+          <article class="note px">
+            <span class="tmpl">TEMPLATE: EDIT ME</span>
+            <h3>Food Trip</h3>
+            <p>
+              [What did you order? Who finished first? Who got the last piece?]
+            </p>
+          </article>
+          <article class="note px">
+            <span class="tmpl">TEMPLATE: EDIT ME</span>
+            <h3>Photo Quest</h3>
+            <p>[Where was the best light? Add your favorite caption here.]</p>
+          </article>
+        </div>
+      </section>
 
-    <section class="gallery section-pad"><div class="section-kicker"><span>05 / VISUAL DIARY</span><span>THROUGH OUR LENS</span></div><div class="gallery-title"><h2 class="display">A WORLD<br>IN <span>FRAMES.</span></h2><p>Little moments. Big memories.<br>A collection of places worth remembering.</p></div><div class="gallery-grid"><figure class="gallery-wide"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=85" alt="Sunrise landscape"><figcaption>01 — GOLDEN HOURS</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=85" alt="Nature"><figcaption>02 — WILD & FREE</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85" alt="Mountain view"><figcaption>03 — OPEN ROADS</figcaption></figure></div></section>
+      <section id="gallery" class="sec" data-n="GALLERY">
+        <h2>Photo gallery</h2>
+        <p class="lead">
+          Beaches, coastal scenery, landmarks, local surroundings and group
+          trips. Click any frame to expand it.
+        </p>
+        <div id="grid"></div>
+      </section>
 
-    <section class="local-section section-pad"><div class="section-kicker"><span>06 / THE LOCAL SCENE</span><span>TASTE • STAY • DO</span></div><div class="local-grid"><a class="local-card food reveal" href="#contact"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85" alt="Food"><div><small>06 / EAT WELL</small><h3>LOCAL<br>FLAVORS<span>.</span></h3><b>FIND YOUR TABLE ↗</b></div></a><a class="local-card stay reveal" href="#contact"><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1000&q=85" alt="Accommodation"><div><small>07 / REST EASY</small><h3>STAY A<br>WHILE<span>.</span></h3><b>FIND YOUR STAY ↗</b></div></a><a class="local-card do reveal" href="#guide"><img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1000&q=85" alt="Outdoor activity"><div><small>09 / GET OUT THERE</small><h3>DO MORE.<br>FEEL MORE<span>.</span></h3><b>FIND AN ADVENTURE ↗</b></div></a></div></section>
+      <section id="food" class="sec" data-n="FOOD">
+        <h2>Food and restaurants</h2>
+        <p class="lead">
+          Fuel up like a local. Restaurant details below are placeholders until
+          verified.
+        </p>
+        <div class="grid">
+          <article class="card px">
+            <div class="ph" data-img="a" data-p="95% 80%" data-s="320%"></div>
+            <h3>Manila Bay Seafood</h3>
+            <p>
+              Fish and shellfish from the bay, grilled or cooked in garlic and
+              butter. Ask what was caught today.
+            </p>
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="a" data-p="60% 22%" data-s="320%"></div>
+            <h3>Pancit Luglug</h3>
+            <p>
+              A Cavite noodle dish: thick rice noodles under a golden,
+              shrimp-flavored sauce with toppings.
+            </p>
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="a" data-p="12% 58%" data-s="320%"></div>
+            <h3>Kakanin</h3>
+            <p>
+              Filipino rice cakes and sweets, sticky, coconutty and made for
+              merienda.
+            </p>
+          </article>
+        </div>
+        <h3 class="sub-h">Local eateries</h3>
+        <div class="grid">
+          <article class="card px">
+            <h3>[RESTAURANT NAME]</h3>
+            <p>Cuisine: [EDIT]<br />Address: [VERIFY]<br />Hours: [VERIFY]</p>
+          </article>
+          <article class="card px">
+            <h3>[RESTAURANT NAME]</h3>
+            <p>Cuisine: [EDIT]<br />Address: [VERIFY]<br />Hours: [VERIFY]</p>
+          </article>
+          <article class="card px">
+            <h3>[RESTAURANT NAME]</h3>
+            <p>Cuisine: [EDIT]<br />Address: [VERIFY]<br />Hours: [VERIFY]</p>
+          </article>
+        </div>
+      </section>
 
-    <section class="guide-section section-pad" id="guide"><div class="section-kicker"><span>08 / BEFORE YOU GO</span><span>THE FIELD GUIDE</span></div><div class="guide-grid"><div><h2 class="display">GO<br>PREPARED<span>.</span></h2><p>Good trips start with a little planning. Here's your quick guide to getting around Cavite.</p></div><div class="guide-items"><article><span>01</span><div><h3>GETTING THERE</h3><p>Travel by bus, jeepney, van, or private vehicle. Routes depend on your starting point and destination.</p></div></article><article><span>02</span><div><h3>GETTING AROUND</h3><p>Use local jeepneys, tricycles, ride-hailing services where available, or your own vehicle.</p></div></article><article><span>03</span><div><h3>SMART TRAVEL TIPS</h3><p>Check opening hours, bring cash, prepare for changing weather, and respect local communities.</p></div></article><article><span>04</span><div><h3>PLAN YOUR BUDGET</h3><p>Set aside money for transport, meals, entrance fees, and a little extra for spontaneous stops.</p></div></article></div></div></section>
+      <section id="stay" class="sec" data-n="STAY">
+        <h2>Accommodation</h2>
+        <p class="lead">
+          Three kinds of rest stops. Business names, rates and amenities are
+          placeholders to be verified.
+        </p>
+        <div class="grid">
+          <article class="card px">
+            <div
+              class="ph"
+              data-img="b"
+              data-p="center 80%"
+              data-s="150%"
+            ></div>
+            <h3>Beachfront Resorts</h3>
+            <p>Rooms steps from the sea.</p>
+            <p class="am">Amenities: sea view, restaurant, parking [VERIFY]</p>
+            <p class="price">₱ X,XXX to X,XXX per night (placeholder)</p>
+            <a
+              class="btn sm"
+              href="#contact"
+              data-subject="Inquiry: Beachfront resort"
+              >INQUIRE</a
+            >
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="c" data-p="75% 20%" data-s="260%"></div>
+            <h3>Private Pool Villas</h3>
+            <p>Privacy for groups and families.</p>
+            <p class="am">Amenities: pool, kitchen, karaoke [VERIFY]</p>
+            <p class="price">₱ XX,XXX per night (placeholder)</p>
+            <a
+              class="btn sm"
+              href="#contact"
+              data-subject="Inquiry: Private pool villa"
+              >INQUIRE</a
+            >
+          </article>
+          <article class="card px">
+            <div class="ph" data-img="a" data-p="25% 35%" data-s="260%"></div>
+            <h3>Budget Transients</h3>
+            <p>Simple, clean beds for short stays.</p>
+            <p class="am">Amenities: fan or aircon, shared bath [VERIFY]</p>
+            <p class="price">₱ XXX to X,XXX per night (placeholder)</p>
+            <a
+              class="btn sm"
+              href="#contact"
+              data-subject="Inquiry: Budget transient"
+              >INQUIRE</a
+            >
+          </article>
+        </div>
+      </section>
 
-    <section class="contact-section" id="contact"><video class="contact-bg" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
-        <source src="video_asset/bg_index.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-      </video><div class="contact-inner"><span class="eyebrow">10 / YOUR NEXT CHAPTER</span><h2 class="display">LET'S MAKE<br><i>MEMORIES.</i></h2><p>Have a question, a recommendation, or a hidden gem to share? We'd love to hear from you.</p><a class="light-button" href="mailto:hello@wanderly.example">GET IN TOUCH <b>↗</b></a><div class="contact-meta"><span>WANDERLY TRAVEL JOURNAL</span><span>INSTAGRAM&nbsp;&nbsp; FACEBOOK&nbsp;&nbsp; TIKTOK</span><span>© 2026 WANDERLY</span></div></div></section>
-  </main>
-  <footer><a class="brand" href="#">WANDER<span>LY</span><sup>®</sup></a><span>MADE FOR THE CURIOUS.</span><a href="#top">BACK TO TOP ↑</a></footer>
-  <script src="script.js"></script>
-</body></html>
+      <section id="guide" class="sec" data-n="GUIDE">
+        <h2>Travel guide</h2>
+        <p class="lead">
+          Prices are estimates. Items marked <span class="v">VERIFY</span> need
+          checking before you go.
+        </p>
+        <div class="cols">
+          <div class="panel px">
+            <h3>A. How to get there</h3>
+            <ul>
+              <li>
+                <b>From Manila:</b> head south via CAVITEX, then follow Antero
+                Soriano Highway through coastal Cavite to Naic. Allow roughly
+                1.5 to 3 hours depending on traffic.
+                <span class="v">VERIFY</span>
+              </li>
+              <li>
+                <b>From PITX:</b> ride a Cavite-bound bus or UV Express marked
+                for Naic or nearby towns, then transfer locally. Route names
+                change. <span class="v">VERIFY at terminal</span>
+              </li>
+            </ul>
+          </div>
+          <div class="panel px">
+            <h3>B. Transportation</h3>
+            <ul>
+              <li><b>Bus:</b> best for long distance from Metro Manila.</li>
+              <li><b>Jeepney:</b> cheap hops between towns and barangays.</li>
+              <li>
+                <b>Tricycle:</b> short rides to beaches and sights. Agree on the
+                fare first.
+              </li>
+              <li>
+                <b>Private vehicle:</b> most flexible. Check parking at each
+                stop. <span class="v">VERIFY</span>
+              </li>
+            </ul>
+          </div>
+          <div class="panel px">
+            <h3>D. Travel tips</h3>
+            <ul>
+              <li>
+                <b>Best time:</b> the dry season, about November to May, is
+                usually comfortable. <span class="v">VERIFY</span>
+              </li>
+              <li>
+                <b>Bring:</b> sunscreen, water, cash, towel, power bank, a light
+                jacket.
+              </li>
+              <li>
+                <b>Transport:</b> leave early, since highway traffic builds up
+                on weekends.
+              </li>
+              <li>
+                <b>Safety:</b> swim only in safe areas, follow weather
+                advisories, and watch your valuables.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="panel px wide">
+          <h3>C. Estimated expenses (per person, in ₱, ESTIMATES)</h3>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Low</th>
+                  <th>High</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Round-trip transport</td>
+                  <td>₱300</td>
+                  <td>₱700</td>
+                </tr>
+                <tr>
+                  <td>Food (one day)</td>
+                  <td>₱400</td>
+                  <td>₱900</td>
+                </tr>
+                <tr>
+                  <td>Beach and entrance fees</td>
+                  <td>₱50</td>
+                  <td>₱300</td>
+                </tr>
+                <tr>
+                  <td>Stay (one night)</td>
+                  <td>₱800</td>
+                  <td>₱4,000</td>
+                </tr>
+                <tr>
+                  <td>Extras and souvenirs</td>
+                  <td>₱200</td>
+                  <td>₱500</td>
+                </tr>
+                <tr>
+                  <th>Estimated total</th>
+                  <th>₱1,750</th>
+                  <th>₱6,400</th>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="activities" class="sec" data-n="QUESTS">
+        <h2>Activities and things to do</h2>
+        <p class="lead">Pick a quest. Finish them all for a perfect weekend.</p>
+        <div class="grid">
+          <article class="quest px">
+            <b>🏊</b>
+            <h3>Beach Swimming</h3>
+            <p>Cool off in the bay.</p>
+            <span class="xp">+50 XP</span>
+          </article>
+          <article class="quest px">
+            <b>⛪</b>
+            <h3>Heritage Walk</h3>
+            <p>Visit the church and old streets.</p>
+            <span class="xp">+60 XP</span>
+          </article>
+          <article class="quest px">
+            <b>🍜</b>
+            <h3>Food Tripping</h3>
+            <p>Noodles, seafood and kakanin.</p>
+            <span class="xp">+70 XP</span>
+          </article>
+          <article class="quest px">
+            <b>📷</b>
+            <h3>Sunset Photography</h3>
+            <p>Catch golden hour on the bay.</p>
+            <span class="xp">+40 XP</span>
+          </article>
+          <article class="quest px">
+            <b>🧭</b>
+            <h3>Coastal Exploration</h3>
+            <p>Follow the shoreline by foot or ride.</p>
+            <span class="xp">+50 XP</span>
+          </article>
+          <article class="quest px">
+            <b>🎲</b>
+            <h3>Group Activities</h3>
+            <p>Beach games, picnics and campfire stories.</p>
+            <span class="xp">+80 XP</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="sec" data-n="CONTACT">
+        <h2>Contact us</h2>
+        <p class="lead">
+          Details in [brackets] are placeholders. Replace them with official
+          information from the Municipality of Naic.
+        </p>
+        <div class="cols">
+          <div class="panel px">
+            <h3>Naic Municipal Tourism Office</h3>
+            <p>Address: [EDIT: Municipal Hall address, Naic, Cavite]</p>
+            <p>Email: [EDIT: official email]</p>
+            <p class="soc">
+              <a
+                class="btn sm"
+                target="_blank"
+                rel="noopener"
+                href="https://www.facebook.com/"
+                >Facebook</a
+              >
+              <a
+                class="btn sm"
+                target="_blank"
+                rel="noopener"
+                href="https://www.instagram.com/"
+                >Instagram</a
+              >
+              <a
+                class="btn sm"
+                target="_blank"
+                rel="noopener"
+                href="https://www.youtube.com/"
+                >YouTube</a
+              >
+            </p>
+            <small
+              >Social buttons open each platform's homepage until you add
+              official page links.</small
+            >
+          </div>
+          <form id="form" class="panel px" novalidate>
+            <label
+              >Name<input name="name" required autocomplete="name"
+            /></label>
+            <label
+              >Email<input
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+            /></label>
+            <label>Subject<input id="subj" name="subject" required /></label>
+            <label
+              >Message<textarea name="message" rows="4" required></textarea>
+            </label>
+            <button class="btn" type="submit">SEND MESSAGE</button>
+            <p id="fm" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        DISCOVER NAIC · A fan-made 16-bit travel guide · Verify all details with
+        official sources before traveling.
+      </p>
+    </footer>
+
+    <div
+      id="lb"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-label="Photo viewer"
+    >
+      <button id="lx" aria-label="Close">✕</button
+      ><button id="lp" aria-label="Previous">◀</button>
+      <div id="lbi" class="ph"></div>
+      <button id="ln" aria-label="Next">▶</button>
+      <p id="lc"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
