@@ -564,16 +564,7 @@ small {
   color: var(--sand);
   font-size: 24px;
 }
-.ph::after {
-  content: "PHOTO SLOT";
-  position: absolute;
-  right: 6px;
-  bottom: 6px;
-  font: 7px var(--f);
-  background: var(--ink);
-  color: var(--sand);
-  padding: 3px 5px;
-}
+
 .hero::after {
   content: "";
 }
