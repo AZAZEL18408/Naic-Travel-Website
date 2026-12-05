@@ -11,6 +11,11 @@ const IMG = {
   boats: "images/boats_on_the_shore.jpg",
   village: "images/village.webp",
   villas: "images/private_villas.webp",
+
+  /* Foods and Restaurants images */
+  kakanin: "images/kakanin.png",
+  seafood: "images/seafood.png",
+  pancitluglug: "images/pancitluglug.png",
 };
 
 /* Gallery: [image key, crop position, crop size, caption, category] */

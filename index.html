@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -15,28 +16,48 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+
+    <!-- Food image styling -->
+    <style>
+      #food .food-photo {
+        background-size: contain !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+        background-color: #fff;
+      }
+    </style>
   </head>
+
   <body>
     <div id="loader">
       <p>LOADING NAIC...</p>
       <div class="bar"><i></i></div>
     </div>
+
     <header id="nav">
       <a class="logo" href="#home">NAIC</a>
       <button id="burger" aria-expanded="false" aria-controls="menu">
         MENU
       </button>
       <nav id="menu" aria-label="Main">
-        <a href="#home">Home</a><a href="#about">About</a
-        ><a href="#attractions">Sights</a><a href="#experiences">Journal</a
-        ><a href="#gallery">Gallery</a><a href="#food">Food</a
-        ><a href="#stay">Stay</a><a href="#guide">Guide</a
-        ><a href="#activities">Quests</a><a href="#contact">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#attractions">Sights</a>
+        <a href="#experiences">Journal</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#food">Food</a>
+        <a href="#stay">Stay</a>
+        <a href="#guide">Guide</a>
+        <a href="#activities">Quests</a>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
+
     <div id="prog" aria-hidden="true"><i></i></div>
+
     <aside id="hud" aria-label="Adventure progress">
-      <b id="lv">LV 1/10</b><span id="dots" aria-hidden="true"></span>
+      <b id="lv">LV 1/10</b>
+      <span id="dots" aria-hidden="true"></span>
     </aside>
 
     <main>
@@ -49,12 +70,10 @@
         data-n="HOME"
       >
         <div class="clouds"><i></i><i></i><i></i></div>
-        <span class="fl" style="left: 7%; top: 62%">🌴</span
-        ><span class="fl" style="right: 8%; top: 58%; animation-delay: -1s"
-          >🐚</span
-        ><span class="fl" style="right: 20%; top: 22%; animation-delay: -2s"
-          >⭐</span
-        >
+        <span class="fl" style="left: 7%; top: 62%">🌴</span>
+        <span class="fl" style="right: 8%; top: 58%; animation-delay: -1s">🐚</span>
+        <span class="fl" style="right: 20%; top: 22%; animation-delay: -2s">⭐</span>
+
         <div class="hero-in">
           <h1>DISCOVER<br />NAIC</h1>
           <p class="loc">Naic, Cavite, Philippines</p>
@@ -62,6 +81,7 @@
           <a class="btn" href="#about">START EXPLORING</a>
           <p class="press">PRESS START</p>
         </div>
+
         <div class="waves"></div>
       </section>
 
@@ -72,6 +92,7 @@
           communities, old stone churches and revolutionary history share the
           same shoreline.
         </p>
+
         <div class="grid">
           <article class="card px">
             <div class="ph" data-img="b" data-p="center 70%" style="background-image: url('images/boats_on_the_shore.jpg') !important;"></div>
@@ -81,6 +102,7 @@
               skies, sea breezes and sunsets over the water.
             </p>
           </article>
+
           <article class="card px">
             <div class="ph" data-img="a" data-p="30% 20%" data-s="220%" style="background-image: url('images/town.jpg') !important;"></div>
             <h3>1897 Revolution</h3>
@@ -89,6 +111,7 @@
               the Philippine Revolution.
             </p>
           </article>
+
           <article class="card px">
             <div class="ph" data-img="a" data-p="90% 70%" data-s="220%" style="background-image: url('images/village.webp') !important;"></div>
             <h3>Culture and Community</h3>
@@ -107,6 +130,7 @@
           Four stops to unlock. Each EXPLORE button opens the place on Google
           Maps.
         </p>
+
         <div class="grid">
           <article class="card px">
             <div class="ph" data-img="a" data-p="35% 25%" data-s="240%"></div>
@@ -115,18 +139,16 @@
               A historic parish church at the heart of town and a natural start
               for a heritage walk.
             </p>
-            <small
-              >Naic, Cavite. Exact address: Captain Ciriaco Nazareno Street,
-              Poblacion, Naic, 4110 Cavite.</small
-            >
-            <a
-              class="btn sm"
-              target="_blank"
-              rel="noopener"
-              href="https://www.google.com/maps/search/?api=1&amp;query=Naic+Parish+Church+Cavite"
-              >EXPLORE</a
-            >
+            <small>
+              Naic, Cavite. Exact address: Captain Ciriaco Nazareno Street,
+              Poblacion, Naic, 4110 Cavite.
+            </small>
+            <a class="btn sm" target="_blank" rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Naic+Parish+Church+Cavite">
+              EXPLORE
+            </a>
           </article>
+
           <article class="card px">
             <div class="ph" data-img="a" data-p="20% 45%" data-s="260%"></div>
             <h3>Casa Hacienda de Naic</h3>
@@ -134,34 +156,31 @@
               A heritage-style property in Naic, popular for its old-world look.
               Check the current visiting policy.
             </p>
-            <small
-              >Captain Ciriaco Nazareno Street, Poblacion, Naic, 4110 Cavite
-              .</small
-            ><a
-              class="btn sm"
-              target="_blank"
-              rel="noopener"
-              href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Hacienda+de+Naic+Cavite"
-              >EXPLORE</a
-            >
+            <small>
+              Captain Ciriaco Nazareno Street, Poblacion, Naic, 4110 Cavite.
+            </small>
+            <a class="btn sm" target="_blank" rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Hacienda+de+Naic+Cavite">
+              EXPLORE
+            </a>
           </article>
+
           <article class="card px">
             <div class="ph" data-img="c" data-p="10% 50%" data-s="200%" style="background-image: url('images/timalan_beach.jpg') !important;"></div>
             <h3>Timalan Beach</h3>
             <p>
               A Manila Bay shoreline for swimming, picnics and sunset watching.
             </p>
-            <small
-              >Timalan area, Naic. Exact address: Timalan Concepcion, Naic, 4110
-              Cavite</small
-            ><a
-              class="btn sm"
-              target="_blank"
-              rel="noopener"
-              href="https://www.google.com/maps/search/?api=1&amp;query=Timalan+Beach+Naic+Cavite"
-              >EXPLORE</a
-            >
+            <small>
+              Timalan area, Naic. Exact address: Timalan Concepcion, Naic, 4110
+              Cavite.
+            </small>
+            <a class="btn sm" target="_blank" rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Timalan+Beach+Naic+Cavite">
+              EXPLORE
+            </a>
           </article>
+
           <article class="card px">
             <div class="ph" data-img="b" data-p="20% 90%" data-s="200%" style="background-image: url('images/boats_on_the_shore.jpg') !important;"></div>
             <h3>Bucana Beach</h3>
@@ -169,16 +188,14 @@
               A coastal stop for sea views, a walk on the shore and relaxed
               afternoons.
             </p>
-            <small
-              >Bucana area, Naic. Exact address: Coastal Road, Barangay Bucana
-              Sasahan, Naic, 4110 Cavite</small
-            ><a
-              class="btn sm"
-              target="_blank"
-              rel="noopener"
-              href="https://www.google.com/maps/search/?api=1&amp;query=Bucana+Beach+Naic+Cavite"
-              >EXPLORE</a
-            >
+            <small>
+              Bucana area, Naic. Exact address: Coastal Road, Barangay Bucana
+              Sasahan, Naic, 4110 Cavite.
+            </small>
+            <a class="btn sm" target="_blank" rel="noopener"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Bucana+Beach+Naic+Cavite">
+              EXPLORE
+            </a>
           </article>
         </div>
       </section>
@@ -191,6 +208,7 @@
           delicacies, experience the moments, adventures, and memories that make
           every visit special.
         </p>
+
         <div class="grid">
           <article class="note px">
             <h3>Group Adventures</h3>
@@ -201,6 +219,7 @@
               memories.
             </p>
           </article>
+
           <article class="note px">
             <h3>Beach Days</h3>
             <p>
@@ -209,6 +228,7 @@
               with friends made it a refreshing escape.
             </p>
           </article>
+
           <article class="note px">
             <h3>Heritage Hunt</h3>
             <p>
@@ -217,6 +237,7 @@
               us appreciate Naic's important place in Philippine history.
             </p>
           </article>
+
           <article class="note px">
             <h3>Food Trip</h3>
             <p>
@@ -225,6 +246,7 @@
               seafood, it was a delicious way to experience local culture.
             </p>
           </article>
+
           <article class="note px">
             <h3>Photo Quest</h3>
             <p>
@@ -245,48 +267,64 @@
         <div id="grid"></div>
       </section>
 
+      <!-- FOODS AND RESTAURANTS -->
       <section id="food" class="sec" data-n="FOOD">
         <h2>Food and restaurants</h2>
         <p class="lead">
-          Fuel up like a local. Restaurant details below are placeholders until
-          verified.
+          Fuel up like a local. Discover the delicious local foods and flavors
+          of Naic, Cavite.
         </p>
+
         <div class="grid">
           <article class="card px">
-            <div class="ph" data-img="a" data-p="95% 80%" data-s="320%"></div>
+            <div
+              class="ph food-photo"
+              style="background-image: url('images/seafood.png');"
+            ></div>
             <h3>Manila Bay Seafood</h3>
             <p>
               Fish and shellfish from the bay, grilled or cooked in garlic and
               butter. Ask what was caught today.
             </p>
           </article>
+
           <article class="card px">
-            <div class="ph" data-img="a" data-p="60% 22%" data-s="320%"></div>
+            <div
+              class="ph food-photo"
+              style="background-image: url('images/pancitluglug.png');"
+            ></div>
             <h3>Pancit Luglug</h3>
             <p>
-              A Cavite noodle dish: thick rice noodles under a golden,
-              shrimp-flavored sauce with toppings.
+              A delicious Filipino noodle dish made with thick rice noodles,
+              savory shrimp sauce, and flavorful toppings.
             </p>
           </article>
+
           <article class="card px">
-            <div class="ph" data-img="a" data-p="12% 58%" data-s="320%"></div>
+            <div
+              class="ph food-photo"
+              style="background-image: url('images/kakanin.png');"
+            ></div>
             <h3>Kakanin</h3>
             <p>
-              Filipino rice cakes and sweets, sticky, coconutty and made for
-              merienda.
+              Traditional Filipino rice cakes and sweets, sticky, coconutty,
+              and perfect for merienda.
             </p>
           </article>
         </div>
+
         <h3 class="sub-h">Local eateries</h3>
         <div class="grid">
           <article class="card px">
             <h3>[RESTAURANT NAME]</h3>
             <p>Cuisine: [EDIT]<br />Address: [VERIFY]<br />Hours: [VERIFY]</p>
           </article>
+
           <article class="card px">
             <h3>[RESTAURANT NAME]</h3>
             <p>Cuisine: [EDIT]<br />Address: [VERIFY]<br />Hours: [VERIFY]</p>
           </article>
+
           <article class="card px">
             <h3>[RESTAURANT NAME]</h3>
             <p>Cuisine: [EDIT]<br />Address: [VERIFY]<br />Hours: [VERIFY]</p>
@@ -300,6 +338,7 @@
           Three kinds of rest stops. Business names, rates and amenities are
           placeholders to be verified.
         </p>
+
         <div class="grid">
           <article class="card px">
             <div
@@ -313,38 +352,28 @@
             <p>Rooms steps from the sea.</p>
             <p class="am">Amenities: sea view, restaurant, parking [VERIFY]</p>
             <p class="price">₱ X,XXX to X,XXX per night (placeholder)</p>
-            <a
-              class="btn sm"
-              href="#contact"
-              data-subject="Inquiry: Beachfront resort"
-              >INQUIRE</a
-            >
+            <a class="btn sm" href="#contact"
+              data-subject="Inquiry: Beachfront resort">INQUIRE</a>
           </article>
+
           <article class="card px">
             <div class="ph" data-p="center" data-s="cover" style="background-image: url('images/private_villas.webp') !important;"></div>
             <h3>Private Pool Villas</h3>
             <p>Privacy for groups and families.</p>
             <p class="am">Amenities: pool, kitchen, karaoke [VERIFY]</p>
             <p class="price">₱ XX,XXX per night (placeholder)</p>
-            <a
-              class="btn sm"
-              href="#contact"
-              data-subject="Inquiry: Private pool villa"
-              >INQUIRE</a
-            >
+            <a class="btn sm" href="#contact"
+              data-subject="Inquiry: Private pool villa">INQUIRE</a>
           </article>
+
           <article class="card px">
             <div class="ph" data-img="a" data-p="25% 35%" data-s="260%" style="background-image: url('images/village.webp') !important;"></div>
             <h3>Budget Transients</h3>
             <p>Simple, clean beds for short stays.</p>
             <p class="am">Amenities: fan or aircon, shared bath [VERIFY]</p>
             <p class="price">₱ XXX to X,XXX per night (placeholder)</p>
-            <a
-              class="btn sm"
-              href="#contact"
-              data-subject="Inquiry: Budget transient"
-              >INQUIRE</a
-            >
+            <a class="btn sm" href="#contact"
+              data-subject="Inquiry: Budget transient">INQUIRE</a>
           </article>
         </div>
       </section>
@@ -355,6 +384,7 @@
           Plan your journey, prepare for the adventure, and discover everything
           Naic has to offer. Your next destination awaits!
         </p>
+
         <div class="cols">
           <div class="panel px">
             <h3>A. How to get there</h3>
@@ -371,6 +401,7 @@
               </li>
             </ul>
           </div>
+
           <div class="panel px">
             <h3>B. Transportation</h3>
             <ul>
@@ -386,6 +417,7 @@
               </li>
             </ul>
           </div>
+
           <div class="panel px">
             <h3>D. Travel tips</h3>
             <ul>
@@ -408,6 +440,7 @@
             </ul>
           </div>
         </div>
+
         <div class="panel px wide">
           <h3>C. Estimated expenses Per person</h3>
           <div class="scroll">
@@ -459,6 +492,7 @@
       <section id="activities" class="sec" data-n="QUESTS">
         <h2>Activities and things to do</h2>
         <p class="lead">Pick a quest. Finish them all for a perfect weekend.</p>
+
         <div class="grid">
           <article class="quest px">
             <b>🏊</b>
@@ -466,30 +500,35 @@
             <p>Cool off in the bay.</p>
             <span class="xp">+50 XP</span>
           </article>
+
           <article class="quest px">
             <b>⛪</b>
             <h3>Heritage Walk</h3>
             <p>Visit the church and old streets.</p>
             <span class="xp">+60 XP</span>
           </article>
+
           <article class="quest px">
             <b>🍜</b>
             <h3>Food Tripping</h3>
             <p>Noodles, seafood and kakanin.</p>
             <span class="xp">+70 XP</span>
           </article>
+
           <article class="quest px">
             <b>📷</b>
             <h3>Sunset Photography</h3>
             <p>Catch golden hour on the bay.</p>
             <span class="xp">+40 XP</span>
           </article>
+
           <article class="quest px">
             <b>🧭</b>
             <h3>Coastal Exploration</h3>
             <p>Follow the shoreline by foot or ride.</p>
             <span class="xp">+50 XP</span>
           </article>
+
           <article class="quest px">
             <b>🎲</b>
             <h3>Group Activities</h3>
@@ -505,6 +544,7 @@
           Have questions about exploring Naic? Contact us for travel
           information, recommendations, and assistance with your visit.
         </p>
+
         <div class="cols">
           <div class="panel px">
             <h3>Naic Municipal Tourism Office</h3>
@@ -514,45 +554,64 @@
             </p>
             <p>Email: tourismnaic@gmail.com</p>
             <p>Telephone: (046) 527-9239</p>
+
             <p class="soc">
-              <a
-                class="btn sm"
-                target="_blank"
-                rel="noopener"
-                href="https://www.facebook.com/"
-                >Facebook</a
-              >
-              <a
-                class="btn sm"
-                target="_blank"
-                rel="noopener"
-                href="https://www.instagram.com/"
-                >Instagram</a
-              >
-              <a
-                class="btn sm"
-                target="_blank"
-                rel="noopener"
-                href="https://www.youtube.com/"
-                >YouTube</a
-              >
+              <a class="btn sm" target="_blank" rel="noopener"
+                href="https://www.facebook.com/">Facebook</a>
+              <a class="btn sm" target="_blank" rel="noopener"
+                href="https://www.instagram.com/">Instagram</a>
+              <a class="btn sm" target="_blank" rel="noopener"
+                href="https://www.youtube.com/">YouTube</a>
             </p>
+
+            <div class="contribution">
+              <h3>Contribution</h3>
+              <ul>
+                <li>
+                  <strong>Ayos – UI / Styling Lead (CSS):</strong>
+                  Visual styling, layout design, and responsive formatting.
+                </li>
+                <li>
+                  <strong>Samar – Content &amp; Research Lead (Information Gatherer):</strong>
+                  Information gathering, source research, and content/data collection.
+                </li>
+                <li>
+                  <strong>Bocboc – Front-End Developer (HTML &amp; JavaScript):</strong>
+                  Page structure (HTML) and client-side interactivity/logic (JS).
+                </li>
+                <li>
+                  <strong>Parra – Front-End Developer (HTML &amp; JavaScript):</strong>
+                  Page structure (HTML) and client-side interactivity/logic (JS).
+                </li>
+                <li>
+                  <strong>Domingo – Quality Assurance (QA) Tester:</strong>
+                  Bug testing, edge-case checks, and usability verification.
+                </li>
+              </ul>
+            </div>
           </div>
+
           <form id="form" class="panel px" novalidate>
-            <label
-              >Name<input name="name" required autocomplete="name"
-            /></label>
-            <label
-              >Email<input
-                name="email"
-                type="email"
-                required
-                autocomplete="email"
-            /></label>
-            <label>Subject<input id="subj" name="subject" required /></label>
-            <label
-              >Message<textarea name="message" rows="4" required></textarea>
+            <label>
+              Name
+              <input name="name" required autocomplete="name" />
             </label>
+
+            <label>
+              Email
+              <input name="email" type="email" required autocomplete="email" />
+            </label>
+
+            <label>
+              Subject
+              <input id="subj" name="subject" required />
+            </label>
+
+            <label>
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+
             <button class="btn" type="submit">SEND MESSAGE</button>
             <p id="fm" role="status"></p>
           </form>
@@ -574,12 +633,13 @@
       aria-modal="true"
       aria-label="Photo viewer"
     >
-      <button id="lx" aria-label="Close">✕</button
-      ><button id="lp" aria-label="Previous">◀</button>
+      <button id="lx" aria-label="Close">✕</button>
+      <button id="lp" aria-label="Previous">◀</button>
       <div id="lbi" class="ph"></div>
       <button id="ln" aria-label="Next">▶</button>
       <p id="lc"></p>
     </div>
+
     <script src="script.js"></script>
   </body>
 </html>
