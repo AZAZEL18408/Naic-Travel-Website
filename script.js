@@ -10,7 +10,15 @@ const IMG = {
 
   boats: "images/boats_on_the_shore.jpg",
   village: "images/village.webp",
-  villas: "images/private_villas.webp",
+
+  /* Accommodation images */
+  villas: "images/villas.png",
+  beach_front: "images/beach_front.png",
+
+  /* Gallery images */
+  facade: "images/facade.png",
+  deck: "images/deck.png",
+  plaza: "images/plaza.jpg",
 
   /* Foods and Restaurants images */
   kakanin: "images/kakanin.png",
@@ -22,12 +30,14 @@ const IMG = {
 const G = [
   ["b", "center", "cover", "Sunset over the bay", "Coastal scenery"],
   ["boats", "15% 40%", "200%", "Boats on the shore", "Beaches"],
-  ["a", "30% 20%", "220%", "Heritage facade", "Historical landmarks"],
-  ["a", "85% 35%", "200%", "Seaside deck", "Local surroundings"],
+
+  ["facade", "center", "cover", "Heritage facade", "Historical landmarks"],
+
+  ["deck", "center", "cover", "Seaside deck", "Local surroundings"],
   ["village", "80% 20%", "200%", "Village lanes", "Local surroundings"],
   ["b", "80% 30%", "200%", "Golden hour hills", "Coastal scenery"],
-  ["a", "45% 95%", "200%", "Group on the plaza", "Group travel activities"],
-  ["c", "25% 85%", "200%", "Palm-lined sands", "Beaches"],
+  ["plaza", "center", "cover", "Group on the plaza", "Group travel activities"],
+  ["beach_front", "center", "cover", "Beach front", "Beaches"],
   ["villas", "center", "cover", "Private Pool Villas", "Accommodation"],
 ];
 
